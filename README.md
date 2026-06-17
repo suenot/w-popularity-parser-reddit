@@ -1,4 +1,4 @@
-# w-popularity-parser-reddit
+# reddit-auto
 
 Reddit parser for [w_popularity](https://github.com/suenot/w-popularity).
 
@@ -27,7 +27,7 @@ For posts: `score → Likes`, `num_comments → Comments`, `permalink → URL`.
 ## Usage
 
 ```go
-import parser "github.com/suenot/w-popularity-parser-reddit"
+import parser "github.com/suenot/reddit-auto"
 
 p := parser.New(parser.Config{})
 snap, err := p.FetchChannel(ctx, "suenot")
